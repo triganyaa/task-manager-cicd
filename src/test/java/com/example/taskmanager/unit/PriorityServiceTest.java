@@ -12,8 +12,7 @@ class PriorityServiceTest {
 
     @Test
     void normalizeShouldReturnNormalForNull() {
-        // Было: assertEquals(Priority.NORMAL, service.normalize(null));
-        assertEquals(Priority.HIGH, service.normalize(null)); // Специально неверное ожидание
+        assertEquals(Priority.NORMAL, service.normalize(null));
     }
 
     @Test
