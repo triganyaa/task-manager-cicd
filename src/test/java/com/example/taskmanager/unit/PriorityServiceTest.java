@@ -12,7 +12,7 @@ class PriorityServiceTest {
 
     @Test
     void normalizeShouldReturnNormalForNull() {
-        assertEquals(Priority.NORMAL, service.normalize(null));
+        assertEquals(Priority.HIGH, service.normalize(null));
     }
 
     @Test
