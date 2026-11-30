@@ -57,10 +57,10 @@ pipeline {
             )
         }
         success {
-            archiveArtifacts(
-                artifacts: 'target/task-manager-cicd-1.0.0.jar',
-                fingerprint: true
-            )
+         archiveArtifacts(
+             artifacts: 'target/incorrect-name.jar', // ОШИБКА: реальный файл называется task-manager-cicd-1.0.0.jar
+             fingerprint: true
+         )
         }
         failure {
             echo 'Pipeline завершился с ошибкой.'
