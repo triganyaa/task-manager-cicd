@@ -1,6 +1,6 @@
 pipeline {
     agent {
-      label 'unknown-java-agent' // Было 'windows-java21-agent'
+      label 'windows-java21-agent'
     }
 
     options {
